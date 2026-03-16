@@ -1,3 +1,5 @@
+
+
 ﻿# Backend PescaEnergia
 
 ## Estructura
@@ -15,3 +17,7 @@
 1. npm install
 2. Configurar .env
 3. npm run dev
+=======
+# AutomatitzacioPescaEnergia
+Programa per acciona dispositus atraves de Mqtt amb horaris i accedents de consum propietat de PescaEnergia
+
