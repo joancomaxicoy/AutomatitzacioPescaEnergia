@@ -1,0 +1,87 @@
+.welcome-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.welcome-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.welcome-card h1 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.welcome-card p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.welcome-info {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+    border: 1px solid #e1e1e1;
+    margin-bottom: 30px;
+}
+
+.welcome-info h3 {
+    color: #333;
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 10px;
+}
+
+.welcome-info p {
+    margin: 8px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+.welcome-info strong {
+    color: #333;
+    min-width: 80px;
+    display: inline-block;
+}
+
+.welcome-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+.discover-button, .devices-button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.discover-button {
+    background: #17a2b8;
+    color: white;
+}
+
+.devices-button {
+    background: #fd7e14;
+    color: white;
+}
+
+.discover-button:hover, .devices-button:hover {
+    opacity: 0.9;
+}
